@@ -4,22 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-CHECK</title>
         <item>
-            <title>1.0.1</title>
-            <pubDate>Sun, 27 Dec 2026 01:33:56 +0900</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <title>1.0.2</title>
+            <pubDate>Sun, 27 Dec 2026 01:39:52 +0900</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[R-CHECK 1.0.1
+            <description sparkle:format="plain-text"><![CDATA[R-CHECK 1.0.2
 
-• Finder와 R-Files에서 PDF를 열 때 도움말 창이 표시되는 문제를 해결했습니다.
-• PDF 한 개는 검사 모드로, 두 개는 비교 모드로 열립니다.
-• 열려 있는 메인 창을 재사용합니다. 메뉴바 프린터에 직접 드롭하면 기존처럼 빠른 검사 영수증을 출력합니다.
+• 외부에서 PDF를 열 때 메인 창 뒤에 도움말 창이 함께 열리던 문제를 수정했습니다.
+• 도움말은 기존처럼 도움말 메뉴에서 열 수 있습니다.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-CHECK-Releases/releases/download/v1.0.1/R-CHECK-1.0.1-3.zip" length="9744135" type="application/octet-stream" sparkle:edSignature="i02D1GwDojeE2VFwgPJuZYl4zkPtNVexdRkGDE3uyyfGnZF1wUiMGeUb1RcIcmF0ifCFSodQvBZsalNwKqpYDA=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-CHECK-Releases/releases/download/v1.0.2/R-CHECK-1.0.2-4.zip" length="9744394" type="application/octet-stream" sparkle:edSignature="fu2T8hjgtbTduk64p/4jc7r5yihOEpiyEfHoSMgpmF86E1XIo3k2KzLhBZsfxbdSz+HrTuZdT4v8egQsXqjdBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RJIjPlAHDX03af4cPRpcqgK9tr5KgiINCM7Ta3SdFgLOhkzPTnXMbl4A8XjzzSM8Hn/INxgkpJt5ndsU73mkAQ==
-length: 1556
+edSignature: 6Z1E+Yl+2BnvoQJJiPD49xSfYRl+1BWcEHwLXYdTcvn2hA/ca8p6JnSBfrXnMCcSysehQw4ttxMgoxeEIFFfDw==
+length: 1411
 -->
