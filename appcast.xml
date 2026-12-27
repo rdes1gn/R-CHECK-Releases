@@ -4,21 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-CHECK</title>
         <item>
-            <title>1.0.2</title>
-            <pubDate>Sun, 27 Dec 2026 01:39:52 +0900</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <title>1.0.3</title>
+            <pubDate>Sun, 27 Dec 2026 18:55:06 +0900</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[R-CHECK 1.0.2
+            <description sparkle:format="plain-text"><![CDATA[R-CHECK 1.0.3
 
-• 외부에서 PDF를 열 때 메인 창 뒤에 도움말 창이 함께 열리던 문제를 수정했습니다.
-• 도움말은 기존처럼 도움말 메뉴에서 열 수 있습니다.
+• 실제 벡터·이미지 재단 마크를 우선합니다. TrimBox만 있으면 전체 용지 규격을 표시하고 재단과 도련은 미확정으로 처리합니다.
+• 두 PDF 중 하나라도 재단을 확인할 수 없으면 페이지 중심에 맞춰 용지 전체를 비교합니다.
+• 검사와 비교 화면에서 PDF 불러오기 문구와 아이콘의 기본색과 마우스를 올렸을 때의 색상을 통일했습니다.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-CHECK-Releases/releases/download/v1.0.2/R-CHECK-1.0.2-4.zip" length="9744394" type="application/octet-stream" sparkle:edSignature="fu2T8hjgtbTduk64p/4jc7r5yihOEpiyEfHoSMgpmF86E1XIo3k2KzLhBZsfxbdSz+HrTuZdT4v8egQsXqjdBg=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-CHECK-Releases/releases/download/v1.0.3/R-CHECK-1.0.3-5.zip" length="9743799" type="application/octet-stream" sparkle:edSignature="fuN2adX4I3R4OID1/d4a8JYIV1Wh0vh/zvdcNh7a4bNEWbaiNHj8queb/gKAgCkvgVMfec3Gp2adOQmrrJafAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6Z1E+Yl+2BnvoQJJiPD49xSfYRl+1BWcEHwLXYdTcvn2hA/ca8p6JnSBfrXnMCcSysehQw4ttxMgoxeEIFFfDw==
-length: 1411
+edSignature: vbFzRxXc5H5rLd5ipozvoFmYmVHkzobV5+stMSUhsSa2Si65oo+8Q/zcxSSdeRmG5Uk78JTuGfgslZGXVOF5Aw==
+length: 1667
 -->
